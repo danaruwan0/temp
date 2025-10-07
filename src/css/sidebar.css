@@ -1,0 +1,76 @@
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 65px;
+  left: 0;
+  width: 65px;
+  height: calc(100vh - 70px);
+  background: #2f63c3;
+  color: #fff;
+  overflow-x: hidden;
+  overflow-y: auto;
+  transition: width 0.3s ease;
+  z-index: 999;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar.expanded {
+  width: 200px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 10px 0;
+}
+
+.sidebar ul li {
+  margin: 5px 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sidebar ul li a {
+  display: flex;
+  align-items: center;
+  padding: 10px 10px;
+  color: #fff;
+  text-decoration: none;
+  gap: 15px;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.sidebar ul li a.active,
+.sidebar ul li a:hover {
+  background: rgba(185, 25, 25, 0.966);
+  transform: translateX(2px);
+}
+
+.sidebar ul li span {
+  opacity: 0;
+  white-space: nowrap;
+  transition: opacity 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar.expanded ul li span {
+  opacity: 1;
+}
+
+/* Scrollbar styling for sidebar */
+.sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #1e4a8e;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
